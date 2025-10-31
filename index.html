@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de consultas medicas</title>
+
+    <!--Inclusión del CSS de Bootstrap-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+    <!--Ruta del Style.css-->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body class="d-flex align-items-center py-4 bg-body-tertiary h-100">
+
+    <!--Contenedor principal para centrar el formulario-->
+    <main class="form-signin m-auto">
+        
+        <h1 class="mb-4">Formulario de Contacto</h1>
+        
+        <!--Inicio del formulario-->
+        <form id="contactForm">
+            <!--Campo Nombre-->
+            <div class="mb-3">
+                <label for="nombre" class="form-label">Nombre Completo <span class="text-danger">*</span></label>
+                <input type="text" class="form-control" id="nombre" placeholder="Escribe tu nombre" required>
+            </div>
+
+            <!--Campo Tipo de Documento-->
+            <div class="mb-3">
+                <label for="tipoDocumento" class="form-label">Tipo de Documento <span class="text-danger">*</span></label>
+                <select class="form-select" id="tipoDocumento" required>
+                    <option selected disabled value="">Seleccione...</option>
+                    <option value="CC">CC</option>
+                    <option value="TI">TI</option>
+                    <option value="CE">CE</option>
+                </select>
+            </div>
+
+            <!--Campo Número de Documento-->
+            <div class="mb-3">
+                <label for="numeroDocumento" class="form-label">Número de Documento <span class="text-danger">*</span></label>
+                <input type="text" class="form-control" id="numeroDocumento" placeholder="Numero de documento " inputmode="numeric" required>
+            </div>
+
+            <!--Campo Correo Electrónico-->
+            <div class="mb-3">
+                <label for="email" class="form-label">Correo Electrónico <span class="text-danger">*</span></label>
+                <input type="email" class="form-control" id="email" placeholder="nombre@ejemplo.com" required>
+            </div>
+
+            <!--Campo Asunto-->
+            <div class="mb-3">
+                <label for="asunto" class="form-label">Asunto <span class="text-danger">*</span></label>
+                <select class="form-select" id="asunto" required>
+                    <option selected disabled value="">Elige una opción...</option>
+                    <option value="1">Consulta General</option>
+                    <option value="2">Soporte Técnico</option>
+                    <option value="3">Ventas</option>
+                </select>
+            </div>
+
+            <!--Campo Descripción-->
+            <div class="mb-3">
+                <label for="mensaje" class="form-label">Descripción</label>
+                <textarea class="form-control" id="mensaje" rows="4" placeholder="Escribe tu mensaje aquí..."></textarea>
+            </div>
+
+            <!--Campo Términos y recursos-->
+            <div class="mb-3 form-check">
+                <input type="checkbox" class="form-check-input" id="terminos">
+                <label class="form-check-label" for="terminos">Acepto los términos y condiciones</label>
+            </div>
+
+            <!--Campo Botón de envío-->
+            <button type="submit" class="btn btn-primary" id="submitBtn" disabled>Enviar Formulario</button>
+        </form>
+
+    </main> 
+
+    <!--JavaScript de Bootstrap-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+    <!-- Enlace a nuestro script personalizado -->
+    <script src="scripts.js"></script>
+</body>
+</html>

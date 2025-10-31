@@ -1,0 +1,14 @@
+html,
+body {
+  height: 100%;
+}
+
+.form-signin {
+  max-width: 480px;
+  padding: 1rem;
+}
+
+/* Pone el texto en rojo cuando el campo es inválido */
+.form-control.is-invalid {
+  color: #dc3545; /* Color de peligro de Bootstrap */
+}
